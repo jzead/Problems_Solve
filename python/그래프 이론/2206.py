@@ -41,7 +41,7 @@ def bfs(board, n, m):
 
 def solve():
     n, m = map(int, input().split())
-    board = [list(input().strip()) for _ in range(n)]
+    board = list(input().strip())
     bfs(board, n, m)
 
 
